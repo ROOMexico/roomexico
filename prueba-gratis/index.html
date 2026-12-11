@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<!-- BASE:START (managed by Coding Agent — do not edit) -->
+<base href="/roomexico/prueba-gratis/">
+<!-- BASE:END -->
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+<!-- SEO Meta Tags -->
+<title>Prueba RooMéxico 7 días gratis · Pedidos en línea sin comisiones</title>
+<meta name="description" content="Vende en línea sin pagar comisión por pedido. Activa tu prueba de 7 días sin tarjeta de crédito." />
+<meta property="og:title" content="Prueba RooMéxico 7 días gratis · Pedidos en línea sin comisiones" />
+<meta property="og:description" content="Vende en línea sin pagar comisión por pedido. Activa tu prueba de 7 días sin tarjeta de crédito." />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Prueba RooMéxico 7 días gratis · Pedidos en línea sin comisiones" />
+<meta name="twitter:description" content="Vende en línea sin pagar comisión por pedido. Activa tu prueba de 7 días sin tarjeta de crédito." />
+<!-- End SEO Meta Tags -->
+<script data-lp-token-hydrate>
+(function(){try{
+  var slug="lp-mxjklxyr-knd21";
+  var SITEK="";
+  var SK='lp_access_'+slug;
+  var map={access_token:'lp_pw_',allowlist_access_token:'lp_al_',pin_access_token:'lp_pin_',paywall_access_token:'lp_paid_'};
+  function siteTok(){try{return SITEK?localStorage.getItem(SITEK):null;}catch(e){return null;}}
+  var u=new URL(location.href);var found=null;var changed=false;
+  var PINP=true;
+  if(!PINP){try{localStorage.removeItem('lp_pin_'+slug);if(SITEK)localStorage.removeItem(SITEK);}catch(e){}}
+  Object.keys(map).forEach(function(p){var v=u.searchParams.get(p);if(v){found=v;try{if(PINP||p!=='pin_access_token'){localStorage.setItem(map[p]+slug,v);if(SITEK&&p==='pin_access_token')localStorage.setItem(SITEK,v);}}catch(e){}if(p==='pin_access_token'){try{sessionStorage.setItem('lp_fresh_'+slug,'1');}catch(e){}}u.searchParams.delete(p);changed=true;}});
+  if(found){try{sessionStorage.setItem(SK,found);}catch(e){}}
+  else{try{if(!sessionStorage.getItem(SK)){var t=localStorage.getItem('lp_pw_'+slug)||localStorage.getItem('lp_al_'+slug)||localStorage.getItem('lp_pin_'+slug)||localStorage.getItem('lp_paid_'+slug)||siteTok();if(t)sessionStorage.setItem(SK,t);}}catch(e){}}
+  if(changed){try{history.replaceState(null,'',u.toString());}catch(e){}}
+  function getTok(){try{return sessionStorage.getItem(SK)||localStorage.getItem('lp_pw_'+slug)||localStorage.getItem('lp_al_'+slug)||localStorage.getItem('lp_pin_'+slug)||localStorage.getItem('lp_paid_'+slug)||siteTok();}catch(e){return null;}}
+  function needsToken(url,method){if(!url)return false;var s=String(url);var m=(method||'GET').toUpperCase();var isSheetWrite=(m==='POST'||m==='PATCH'||m==='PUT'||m==='DELETE')&&/\/sheet-rows(\/|$|\?)/.test(s);var isSheetRead=/\/sheet-data(\/|$|\?)/.test(s);var isLlm=/\/api\/landing-pages\/public\/[^/]+\/(llm|llm-config)(\/|$|\?)/.test(s);return isSheetWrite||isSheetRead||isLlm;}
+  if(window.fetch){var _f=window.fetch;window.fetch=function(input,init){try{var url=typeof input==='string'?input:(input&&input.url)||'';var method=(init&&init.method)||(input&&input.method)||'GET';if(needsToken(url,method)){var tok=getTok();if(tok){init=init||{};var h=new Headers(init.headers||(typeof input!=='string'?input.headers:undefined)||{});if(!h.has('X-Landing-Page-Token'))h.set('X-Landing-Page-Token',tok);init.headers=h;}}}catch(e){}return _f.call(this,input,init);};}
+  if(window.XMLHttpRequest){var _o=XMLHttpRequest.prototype.open;var _s=XMLHttpRequest.prototype.send;XMLHttpRequest.prototype.open=function(m,u){this.__lpM=m;this.__lpU=u;return _o.apply(this,arguments);};XMLHttpRequest.prototype.send=function(){try{if(needsToken(this.__lpU,this.__lpM)){var tok=getTok();if(tok)this.setRequestHeader('X-Landing-Page-Token',tok);}}catch(e){}return _s.apply(this,arguments);};}
+}catch(e){}})();
+</script>
+
+<script data-field-replace>
+(function(){
+  var params=new URLSearchParams(window.location.search);
+  var fields={};
+  var paramMap={
+    'first_name':'firstName','last_name':'lastName','full_name':'fullName',
+    'email':'email','phone':'phone','company':'company',
+    'city':'city','state':'state','country':'country'
+  };
+  var skipTags={'SCRIPT':1,'STYLE':1,'NOSCRIPT':1,'TEXTAREA':1,'CODE':1,'PRE':1};
+  var hasUrlFields=false;
+  for(var p in paramMap){
+    var v=params.get(p);
+    if(v){fields[paramMap[p]]=v;hasUrlFields=true;}
+  }
+  var contactId=params.get('contact_id');
+  function esc(s){
+    if(!s)return s;
+    var d=document.createElement('div');
+    d.appendChild(document.createTextNode(s));
+    return d.innerHTML;
+  }
+  function doReplace(data){
+    var r={};
+    r['{{full_name}}']=esc(((data.firstName||'')+' '+(data.lastName||'')).trim()||((data.fullName||data.name)||''));
+    r['{{first_name}}']=esc(data.firstName||(data.name?data.name.split(' ')[0]:'')||'');
+    r['{{last_name}}']=esc(data.lastName||(data.name&&data.name.indexOf(' ')>-1?data.name.substring(data.name.indexOf(' ')+1):'')||'');
+    r['{{email}}']=esc(data.email||'');
+    r['{{phone}}']=esc(data.phone||'');
+    r['{{company}}']=esc(data.company||'');
+    r['{{city}}']=esc(data.city||'');
+    r['{{state}}']=esc(data.state||'');
+    r['{{country}}']=esc(data.country||'');
+    r['{{date}}']=new Date().toLocaleDateString();
+    r['{{time}}']=new Date().toLocaleTimeString();
+    r['{{location}}']=[data.city,data.state,data.country].filter(Boolean).join(', ');
+    r['{{tracking_id}}']=esc(data.trackingId||'');
+    r['{{lastClickedProduct}}']=esc(data.lastClickedProduct||'');
+    r['{{lastProductClickDate}}']=esc(data.lastProductClickDate||'');
+    r['{{lastClickedProductPrice}}']=esc(data.lastClickedProductPrice||'');
+    r['{{lastClickedProductURL}}']=esc(data.lastClickedProductURL||'');
+    r['{{productsClickedCount}}']=esc(data.productsClickedCount||'0');
+    r['{{ip_address}}']=esc(data.ipAddress||'');
+    r['{{ip}}']=esc(data.ipAddress||'');
+    if(data.customFields){
+      for(var k in data.customFields){
+        r['{{'+k+'}}']=esc(String(data.customFields[k]||''));
+      }
+    }
+    params.forEach(function(v,k){
+      if(!paramMap[k]&&k!=='contact_id'&&k!=='page_id'&&k.indexOf('utm_')!==0){
+        r['{{'+k+'}}']=esc(v);
+      }
+    });
+    var hasValues=false;
+    for(var key in r){if(r[key]){hasValues=true;break;}}
+    if(!hasValues)return;
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{
+      acceptNode:function(n){
+        var p=n.parentNode;
+        if(p&&skipTags[p.nodeName])return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    var node;
+    while(node=walker.nextNode()){
+      var txt=node.nodeValue;
+      if(txt&&txt.indexOf('{{')>-1){
+        var changed=txt;
+        for(var ph in r){
+          if(r[ph]&&changed.indexOf(ph)>-1){
+            changed=changed.split(ph).join(r[ph]);
+          }
+        }
+        if(changed!==txt)node.nodeValue=changed;
+      }
+    }
+    var attrs=['value','placeholder','content','alt','title'];
+    attrs.forEach(function(attr){
+      var els=document.querySelectorAll('['+attr+'*="{{"]');
+      for(var i=0;i<els.length;i++){
+        var tag=els[i].tagName;
+        if(skipTags[tag])continue;
+        var val=els[i].getAttribute(attr);
+        if(val){
+          var nv=val;
+          for(var ph in r){
+            if(r[ph]&&nv.indexOf(ph)>-1){
+              nv=nv.split(ph).join(r[ph]);
+            }
+          }
+          if(nv!==val)els[i].setAttribute(attr,nv);
+        }
+      }
+    });
+  }
+  function run(){
+    if(contactId){
+      var xhr=new XMLHttpRequest();
+      xhr.open('GET','https://app.jugodelimon.com.mx/api/landing/context/'+encodeURIComponent(contactId)+'?page_id=10636');
+      xhr.onload=function(){
+        if(xhr.status===200){
+          try{
+            var resp=JSON.parse(xhr.responseText);
+            if(resp.success&&resp.contact){
+              var merged=resp.contact;
+              for(var k in fields){merged[k]=fields[k];}
+              doReplace(merged);
+              return;
+            }
+          }catch(e){}
+        }
+        if(hasUrlFields)doReplace(fields);
+      };
+      xhr.onerror=function(){if(hasUrlFields)doReplace(fields);};
+      xhr.send();
+    }else if(hasUrlFields){
+      doReplace(fields);
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}
+  else{run();}
+})();
+</script>
+<script data-payment>
+(function(){
+  var slug='WHsRRqVPPi';
+  var apiBase='https://app.jugodelimon.com.mx';
+  var successSubtext='';var successBtnLabel='Continue';var successBtnColor='#16a34a';var successRedirect='';
+  function findEmail(){
+    var ids=['email','emailAddress','buyer-email','buyerEmail','user-email','userEmail','checkout-email','customer-email','contact-email'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.includes('@'))return el.value.trim();}
+    var inputs=document.querySelectorAll('input[type="email"],input[name*="email"],input[placeholder*="email"],input[placeholder*="Email"]');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.includes('@'))return inputs[j].value.trim();}
+    return '';
+  }
+  function findName(){
+    var ids=['name','fullName','full-name','buyer-name','buyerName','customer-name','userName','user-name'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value)return el.value.trim();}
+    var inputs=document.querySelectorAll('input[name*="name"]:not([name*="email"]):not([type="email"]),input[placeholder*="name"]:not([placeholder*="email"]):not([type="email"]),input[placeholder*="Name"]:not([type="email"])');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value)return inputs[j].value.trim();}
+    return '';
+  }
+  function findPhone(){var ids=['phone','phoneNumber','phone-number','tel','telephone','mobile','mobileNumber','cell','contact-phone','buyer-phone'];for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.trim())return el.value.trim();}var inputs=document.querySelectorAll('input[type="tel"],input[name*="phone"],input[name*="tel"],input[name*="mobile"],input[placeholder*="phone"],input[placeholder*="Phone"]');for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.trim())return inputs[j].value.trim();}return '';}
+  var __realProcessPayment=function(a,b,c,d,e){
+    var amountCents,email,productName,productDescription,customerName,quantity;
+    if(a&&typeof a==='object'){
+      amountCents=a.amountCents;email=a.email;productName=a.productName;
+      productDescription=a.productDescription||'';customerName=a.name||'';quantity=a.quantity||1;
+    }else{
+      amountCents=typeof a==='number'?a:0;productName=typeof b==='string'?b:'';
+      productDescription=typeof c==='string'?c:'';email='';customerName='';quantity=1;
+    }
+    if(!email)email=findEmail();
+    if(!customerName)customerName=findName();
+    var phone=findPhone();
+    if(!productName){alert('Product name is required.');return Promise.reject('no_product_name');}
+    if(!amountCents||amountCents<100){alert('Amount must be at least $1.00');return Promise.reject('invalid_amount');}
+    if(!email){alert('Please enter your email address.');return Promise.reject('no_email');}
+    var successBase=window.location.href.split('?')[0];
+    var __pLoc=(document.documentElement.lang||navigator.language||'en');
+    return fetch(apiBase+'/api/landing-pages/public/'+slug+'/payment/checkout',{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({email:email,name:customerName,phone:phone||'',amountCents:amountCents,productName:productName,productDescription:productDescription,quantity:quantity,locale:__pLoc,successUrl:successBase+'?payment=success&product='+encodeURIComponent(productName)+'&session_id={CHECKOUT_SESSION_ID}',cancelUrl:successBase+'?payment=cancelled'})
+    }).then(function(r){return r.json();}).then(function(d){
+      if(d.checkoutUrl){window.location.href=d.checkoutUrl;}
+      else{alert(d.error||'Failed to process payment');throw new Error(d.error);}
+    });
+  };
+  Object.defineProperty(window,'__processPayment',{value:__realProcessPayment,writable:false,configurable:false});
+  document.addEventListener('DOMContentLoaded',function(){
+    var urlParams=new URLSearchParams(window.location.search);
+    if(urlParams.get('payment')==='success'){
+      var sidP=urlParams.get('session_id');
+      if(sidP){try{fetch(apiBase+'/api/landing-pages/public/'+slug+'/checkout/confirm',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sessionId:sidP})}).catch(function(){});}catch(e){}}
+      var pName=urlParams.get('product')||'your item';
+      var overlay=document.createElement('div');overlay.id='payment-success-overlay';
+      overlay.style.cssText='position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999999;font-family:system-ui,-apple-system,sans-serif;';
+      function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+      var subTxt=successSubtext||('Thank you for purchasing '+pName+'.');
+      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;background:color-mix(in srgb,'+successBtnColor+' 12%,white);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="'+successBtnColor+'" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Payment Successful!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-pay-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
+      document.body.appendChild(overlay);
+      var pBtn=document.getElementById('lp-pay-success-btn');
+      if(pBtn){pBtn.addEventListener('click',function(){if(successRedirect){window.location.href=successRedirect;}else{overlay.remove();window.history.replaceState({},'',window.location.pathname);}});}
+    }
+  });
+})();
+</script>
+<script data-cart>
+(function(){
+  var slug='WHsRRqVPPi';
+  var apiBase='https://app.jugodelimon.com.mx';
+  var successSubtext='';var successBtnLabel='Continue';var successBtnColor='#16a34a';var successRedirect='';
+  function findCartEmail(){
+    var ids=['email','emailAddress','buyer-email','buyerEmail','user-email','userEmail','checkout-email','customer-email','contact-email'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.includes('@'))return el.value.trim();}
+    var inputs=document.querySelectorAll('input[type="email"],input[name*="email"],input[placeholder*="email"],input[placeholder*="Email"]');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.includes('@'))return inputs[j].value.trim();}
+    return '';
+  }
+  function findCartName(){
+    var ids=['name','fullName','full-name','buyer-name','buyerName','customer-name','userName','user-name'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value)return el.value.trim();}
+    var inputs=document.querySelectorAll('input[name*="name"]:not([name*="email"]):not([type="email"]),input[placeholder*="name"]:not([placeholder*="email"]):not([type="email"]),input[placeholder*="Name"]:not([type="email"])');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value)return inputs[j].value.trim();}
+    return '';
+  }
+  function findCartPhone(){var ids=['phone','phoneNumber','phone-number','tel','telephone','mobile','mobileNumber','cell','contact-phone','buyer-phone'];for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.trim())return el.value.trim();}var inputs=document.querySelectorAll('input[type="tel"],input[name*="phone"],input[name*="tel"],input[name*="mobile"],input[placeholder*="phone"],input[placeholder*="Phone"]');for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.trim())return inputs[j].value.trim();}return '';}
+  var __realCart=function(arg){
+    var items, email='', customerName='', successUrl, cancelUrl, currency;
+    if(Array.isArray(arg)){items=arg;}
+    else if(arg&&typeof arg==='object'){
+      items=arg.items;email=arg.email||'';customerName=arg.name||arg.customerName||'';
+      successUrl=arg.successUrl;cancelUrl=arg.cancelUrl;currency=arg.currency;
+    }
+    if(!Array.isArray(items)||items.length===0){alert('No items in cart.');return Promise.reject('no_items');}
+    var cleanItems=[];var totalCents=0;
+    for(var i=0;i<items.length;i++){
+      var it=items[i];if(!it||typeof it!=='object'){alert('Invalid item at position '+i);return Promise.reject('bad_item');}
+      var nm=typeof it.name==='string'?it.name.trim():'';
+      if(!nm){alert('Item '+(i+1)+' is missing a name.');return Promise.reject('no_name');}
+      var amt=typeof it.amountCents==='number'?it.amountCents:(typeof it.amount==='number'?Math.round(it.amount*100):NaN);
+      if(!isFinite(amt)||amt<1){alert('Item "'+nm+'" needs a valid amount in cents.');return Promise.reject('bad_amount');}
+      var qty=(typeof it.quantity==='number'&&it.quantity>0)?Math.floor(it.quantity):1;
+      cleanItems.push({name:nm,description:it.description||'',amountCents:amt,quantity:qty});
+      totalCents+=amt*qty;
+    }
+    if(totalCents<50){alert('Cart total must be at least $0.50');return Promise.reject('total_too_low');}
+    if(!email)email=findCartEmail();
+    if(!customerName)customerName=findCartName();
+    var cartPhone=findCartPhone();
+    if(!email){var p=window.prompt('Enter your email for the receipt:','');if(p&&p.indexOf('@')>-1){email=p.trim();}else{alert('An email address is required to complete checkout.');return Promise.reject('no_email');}}
+    var successBase=window.location.href.split('?')[0];
+    var body={email:email,name:customerName,items:cleanItems,locale:(document.documentElement.lang||navigator.language||'en')};
+    if(currency)body.currency=currency;
+    if(cartPhone)body.phone=cartPhone;
+    body.successUrl=successUrl||(successBase+'?cart=success&email='+encodeURIComponent(email)+'&session_id={CHECKOUT_SESSION_ID}');
+    body.cancelUrl=cancelUrl||(successBase+'?cart=cancelled');
+    return fetch(apiBase+'/api/landing-pages/public/'+slug+'/cart/checkout',{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify(body)
+    }).then(function(r){return r.json();}).then(function(d){
+      if(d.checkoutUrl){window.location.href=d.checkoutUrl;}
+      else{alert(d.error||'Failed to process checkout');throw new Error(d.error);}
+    });
+  };
+  try{Object.defineProperty(window,'__processCart',{value:__realCart,writable:false,configurable:false});}catch(e){window.__processCart=__realCart;}
+  document.addEventListener('DOMContentLoaded',function(){
+    var urlParams=new URLSearchParams(window.location.search);
+    if(urlParams.get('cart')==='success'){
+      var sidC=urlParams.get('session_id');
+      if(sidC){try{fetch(apiBase+'/api/landing-pages/public/'+slug+'/checkout/confirm',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sessionId:sidC})}).catch(function(){});}catch(e){}}
+      if(document.getElementById('payment-success-overlay')||document.getElementById('donation-success-overlay')||document.getElementById('cart-success-overlay'))return;
+      var overlay=document.createElement('div');overlay.id='cart-success-overlay';
+      overlay.style.cssText='position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999999;font-family:system-ui,-apple-system,sans-serif;';
+      function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+      var subTxt=successSubtext||'Thank you for your order.';
+      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;background:color-mix(in srgb,'+successBtnColor+' 12%,white);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="'+successBtnColor+'" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Order Confirmed!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-cart-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
+      document.body.appendChild(overlay);
+      var cBtn=document.getElementById('lp-cart-success-btn');
+      if(cBtn){cBtn.addEventListener('click',function(){if(successRedirect){window.location.href=successRedirect;}else{overlay.remove();window.history.replaceState({},'',window.location.pathname);}});}
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="z0"><header class="z1"><div class="z2"><a class="z3" href="../" aria-label="RooMéxico, inicio"><img class="z4" src="https://app.jugodelimon.com.mx/objects/quick-uploads/2494/46b1ba8e2ebe5954.png" alt="RooMéxico · Restaurant Online Ordering México"></a><a class="z5 btn" href="https://wa.me/525587970210?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20RooM%C3%A9xico%20para%20mi%20restaurante"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"></path></svg>WhatsApp</a></div></header><section class="z6"><div class="z7"><span class="z8 in"><span class="z9"></span>7 días gratis · sin tarjeta de crédito</span><h1 class="za in">Vende en línea <span class="zb sf">sin pagar comisión</span> por cada pedido.</h1><p class="zc in">Pedidos a domicilio y para llevar, menú QR, POS, reservaciones y lealtad, con tu marca. Desde $339 MXN + IVA al mes por sucursal.</p><div class="zd in"><span class="ze"><svg class="zf" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12l5 5L20 7"></path></svg>Tus clientes te piden directo y el dinero llega a tu cuenta</span><span class="ze"><svg class="zf" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12l5 5L20 7"></path></svg>Te ayudamos a configurar tu menú por videollamada</span><span class="ze"><svg class="zf" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12l5 5L20 7"></path></svg>Soporte en español por WhatsApp</span><span class="ze"><svg class="zf" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12l5 5L20 7"></path></svg>Sin contratos forzosos ni costo de instalación</span></div></div><div class="z10 in"><div class="z11"><div class="f-ok" hidden><div class="z12"><h3 class="z13">¡Gracias! Ya recibimos tus datos.</h3><p class="z14">Te escribimos por WhatsApp en horario laboral para activar tu prueba de 7 días.</p></div></div><div class="f-wrap"><form class="z15"><h3 class="z16">Activa tu prueba gratis de 7 días</h3><label class="z17">Nombre<input class="z18" type="text" name="name" required autocomplete="name"></label><label class="z17">Nombre del restaurante<input class="z18" type="text" name="restaurant" required autocomplete="organization"></label><div class="z19"><label class="z1a">WhatsApp<input class="z18" type="tel" name="phone" required autocomplete="tel"></label><label class="z1a">Ciudad<input class="z18" type="text" name="city" autocomplete="address-level2"></label></div><label class="z17">Correo<input class="z18" type="email" name="email" autocomplete="email"></label><label class="z17">¿Qué te interesa?<select class="z1b" name="interest"><option>Pedidos en línea y delivery</option><option>Menú QR y pedidos en mesa</option><option>POS y pantalla de cocina</option><option>Reservaciones</option><option>Web y app con mi marca</option><option>Migrar desde GloriaFood</option><option>Todo el paquete</option></select></label><button type="submit" class="z1c btn">Quiero mi prueba gratis</button><p class="z1d">Sin tarjeta de crédito. Al enviar aceptas nuestro aviso de privacidad.</p></form></div></div></div></section><section class="z1e"><div class="z1f rv"><video class="z20" autoplay muted loop playsinline preload="metadata" aria-label="Video 1 · Del celular a la cocina (30 s)" src="https://app.jugodelimon.com.mx/objects/generated-videos/2297/1796944304981-vid_1796944304981_kq5mc-final.mp4"></video><div class="z21"><div class="z22"><span class="z23">Mira cómo funciona</span><span class="z24">Del celular de tu cliente a tu cocina, en segundos.</span></div></div></div></section><section class="z25"><div class="z26 rv"><span class="z27">Lo que resuelves desde el primer día</span><h2 class="z28">Menos comisiones, <span class="sf">más clientes que regresan.</span></h2></div><div class="z29"><div class="z2a lift rv"><span class="z2b">01</span><p class="z2c">“Las apps de delivery se quedan con una parte de cada venta.”</p><div class="z2d"></div><p class="z2e"><strong class="z2f">Pedidos directos, 0% comisión.</strong> Tu web, tu app y tu menú QR venden por ti.</p></div><div class="z2a lift rv"><span class="z2b">02</span><p class="z2c">“Se pierden comandas en hora pico.”</p><div class="z2d"></div><p class="z2e"><strong class="z2f">POS y pantalla de cocina.</strong> Cada pedido llega completo a la cocina.</p></div><div class="z2a lift rv"><span class="z2b">03</span><p class="z2c">“Vienen una vez y no regresan.”</p><div class="z2d"></div><p class="z2e"><strong class="z2f">Lealtad y cupones.</strong> Recompensas y promociones para traerlos de vuelta.</p></div></div></section><section class="z30"><div class="z31 rv"><div class="z32"><img class="z33" src="https://app.jugodelimon.com.mx/objects/quick-uploads/2494/b5ea878bc63feff8.jpg" alt="Menú en línea de RooMéxico en computadora, tablet y celular" loading="lazy"></div><div class="z34"><span class="z27">Tu marca en todas las pantallas</span><h2 class="z35">Tu menú en la web, la tablet y el celular de tus clientes.</h2><p class="z36">Con tu logo y tus colores. Tus clientes piden y pagan sin descargar nada.</p></div></div></section><section class="z37"><div class="z38 rv"><video class="z20" autoplay muted loop playsinline preload="metadata" aria-label="Video 2 · Menú QR en la mesa (vertical)" src="https://app.jugodelimon.com.mx/objects/generated-videos/2297/1796944335721-vid_1796944335721_ufd5nu-final.mp4"></video><div class="z21"><div class="z22"><span class="z23">Menú QR</span><span class="z39">Escanea, pide y paga. Sin esperar al mesero.</span></div></div></div><div class="z38 rv"><video class="z20" autoplay muted loop playsinline preload="metadata" aria-label="Video 3 · El dueño y sus números (vertical)" src="https://app.jugodelimon.com.mx/objects/generated-videos/2297/1796944366556-vid_1796944366556_mfjbbq-final.mp4"></video><div class="z21"><div class="z22"><span class="z23">Reportes</span><span class="z39">Tus ventas y tus clientes, siempre a la mano.</span></div></div></div></section><section class="z3a"><div class="z3b rv"><span class="z27">Planes y precios</span><h2 class="z3c">Elige tu plan después <span class="sf">de probarlo.</span></h2><p class="z3d">7 días de prueba gratis · pedidos y productos ilimitados · sin costo de instalación · sin contratos forzosos</p></div><div class="z3e" role="group" aria-label="Periodo de pago"><button type="button" class="z3f billbtn" data-b="m" aria-pressed="true">Mensual</button><button type="button" class="z40 billbtn" data-b="a" aria-pressed="false">Anual · 2 meses gratis</button></div><div class="z41"><div class="z42 lift rv"><div class="z43"><h3 class="z44">Esencial</h3></div><p class="z45">Para empezar a vender en línea con tu propio canal.</p><div class="z46"><div class="z47"><span class="z48">$<span class="bill" data-m="339" data-a="3,390">339</span></span><span class="z49">MXN + IVA <span class="bill" data-m="al mes" data-a="al año">al mes</span></span></div><span class="z4a"><span class="bill" data-m="Pago mes a mes · o $3,390 al año" data-a="Equivale a $282 al mes · ahorras 2 meses">Pago mes a mes · o $3,390 al año</span></span></div><div class="z2d"></div><div class="z4b"><span class="ze"><svg class="zf" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12l5 5L20 7"></path></svg>Pedidos y productos ilimitados</span><span class="ze"><svg class="zf" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12l5 5L20 7"></path></svg>Menú QR y pedidos con QR</span><span class="ze"><svg class="zf" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12l5 5L20 7"></path></svg>Sitio web con dominio propio y SSL</span><span class="ze"><svg class="zf" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12l5 5L20 7"></path></svg>POS en línea y comandas (KOT)</span><span class="ze"><svg class="zf" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12l5 5L20 7"></path></svg>Pasarela de pago propia</span></div><a class="z4c btn" href="#">Probar 7 días gratis</a></div><div class="z4d lift rv"><div class="z43"><h3 class="z44">Crecimiento</h3><span class="z4e">Más elegido</span></div><p class="z45">Para restaurantes con salón, reservaciones y clientes frecuentes.</p><div class="z46"><div class="z47"><span class="z48">$<span class="bill" data-m="909" data-a="9,090">909</span></span><span class="z49">MXN + IVA <span class="bill" data-m="al mes" data-a="al año">al mes</span></span></div><span class="z4a"><span class="bill" data-m="Pago mes a mes · o $9,090 al año" data-a="Equivale a $757 al mes · ahorras 2 meses">Pago mes a mes · o $9,090 al año</span></span></div><div class="z4f"></div><div class="z4b"><span class="ze"><svg class="zf" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12l5 5L20 7"></path></svg>Todo lo de Esencial</span><span class="ze"><svg class="zf" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12l5 5L20 7"></path></svg>Reservaciones de mesas</span><span class="ze"><svg class="zf" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12l5 5L20 7"></path></svg>Programa de lealtad, cupones y ofertas</span><span class="ze"><svg class="zf" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12l5 5L20 7"></path></svg>Pedidos en mesa o habitación</span><span class="ze"><svg class="zf" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12l5 5L20 7"></path></svg>Gestión de meseros y repartidores</span></div><a class="z50 btn" href="#">Probar 7 días gratis</a></div><div class="z42 lift rv"><div class="z43"><h3 class="z44">Premium</h3></div><p class="z45">Para marcas que quieren su propia app en el celular del cliente.</p><div class="z46"><div class="z47"><span class="z48">$<span class="bill" data-m="1,689" data-a="16,890">1,689</span></span><span class="z49">MXN + IVA <span class="bill" data-m="al mes" data-a="al año">al mes</span></span></div><span class="z4a"><span class="bill" data-m="Pago mes a mes · o $16,890 al año" data-a="Equivale a $1,407 al mes · ahorras 2 meses">Pago mes a mes · o $16,890 al año</span></span></div><div class="z2d"></div><div class="z4b"><span class="ze"><svg class="zf" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12l5 5L20 7"></path></svg>Todo lo de Crecimiento</span><span class="ze"><svg class="zf" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12l5 5L20 7"></path></svg>App móvil con tu marca (Android e iOS)</span><span class="ze"><svg class="zf" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12l5 5L20 7"></path></svg>Notificaciones push a tus clientes</span></div><a class="z4c btn" href="#">Probar 7 días gratis</a></div></div><p class="z51 rv">Precios por sucursal, en pesos mexicanos más IVA. La base del precio está en dólares estadounidenses (USD), por lo que puede tener cambios y actualizaciones de acuerdo con el tipo de cambio.</p></section><section class="z30"><div class="z52 rv"><div class="z46"><span class="z53">+10,000</span><span class="z54">restaurantes usan la tecnología</span></div><div class="z46"><span class="z53">30</span><span class="z54">países</span></div><div class="z46"><span class="z53">1.3 M</span><span class="z54">pedidos procesados</span></div><div class="z46"><span class="z53">4.8 / 5</span><span class="z54">calificación en Capterra</span></div></div></section><section class="z55"><div class="z56 rv"><div class="z57"><span class="z58">¿Usas GloriaFood? Se retira en marzo de 2027.</span><span class="z59">Migramos tu menú y tu operación sin que dejes de vender.</span></div><a class="z5a btn" href="https://wa.me/525587970210?text=Hola%2C%20uso%20GloriaFood%20y%20quiero%20migrar%20mi%20restaurante%20con%20RooM%C3%A9xico">Quiero migrar</a></div></section><section class="z5b"><div class="z5c"><div class="z5d rv"><h2 class="z28">Preguntas <span class="sf">frecuentes</span></h2><p class="z36">¿Otra duda? Escríbenos por WhatsApp de lunes a viernes, de 10:00 a 18:00 h.</p></div><div class="z5e"><div class="z5f rv"><h3 class="z60">¿La prueba tiene costo?</h3><p class="z61">No. Son 7 días gratis y no pedimos tarjeta de crédito.</p></div><div class="z5f rv"><h3 class="z60">¿Cobran comisión por pedido?</h3><p class="z61">No. Pagas un plan fijo desde $339 MXN + IVA al mes por sucursal.</p></div><div class="z5f rv"><h3 class="z60">¿Necesito saber de tecnología?</h3><p class="z61">No. Te acompañamos en la configuración por videollamada.</p></div><div class="z5f rv"><h3 class="z60">¿Funciona en mi ciudad?</h3><p class="z61">Sí. Trabajamos con restaurantes en todo México.</p></div><div class="z5f rv"><h3 class="z60">Uso GloriaFood, ¿me sirve?</h3><p class="z61">Sí. GloriaFood se retira en marzo de 2027 y migramos tu menú sin que dejes de vender.</p></div><div class="z5f rv"><h3 class="z60">¿Qué pasa al terminar la prueba?</h3><p class="z61">Eliges el plan que más te convenga, mensual o anual. Si no te convence, no pagas nada.</p></div></div></div></section><section class="z62"><div class="z63 rv"><div class="z64"><h2 class="z65">Empieza hoy tu prueba <span class="z66 sf">de 7 días.</span></h2><p class="z67">Sin tarjeta de crédito y sin contratos. Te ayudamos a tener tu menú en línea.</p><div class="z19"><a class="z68 btn" href="https://calendly.com/socialmediamexico/video-llamada-30">Agendar demo</a><a class="z69 btn" href="https://wa.me/525587970210?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20RooM%C3%A9xico%20para%20mi%20restaurante"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"></path></svg>WhatsApp 55 8797 0210</a></div><span class="z6a">contacto@roomexico.com · Lunes a viernes, 10:00 a 18:00 h</span></div><div class="z6b"><div class="z11"><div class="f-ok" hidden><div class="z12"><h3 class="z13">¡Gracias! Ya recibimos tus datos.</h3><p class="z14">Te escribimos por WhatsApp en horario laboral para activar tu prueba de 7 días.</p></div></div><div class="f-wrap"><form class="z15"><h3 class="z16">Solicita tu demo gratis</h3><label class="z17">Nombre<input class="z18" type="text" name="name" required autocomplete="name"></label><label class="z17">Nombre del restaurante<input class="z18" type="text" name="restaurant" required autocomplete="organization"></label><div class="z19"><label class="z1a">WhatsApp<input class="z18" type="tel" name="phone" required autocomplete="tel"></label><label class="z1a">Ciudad<input class="z18" type="text" name="city" autocomplete="address-level2"></label></div><label class="z17">Correo<input class="z18" type="email" name="email" autocomplete="email"></label><label class="z17">¿Qué te interesa?<select class="z1b" name="interest"><option>Pedidos en línea y delivery</option><option>Menú QR y pedidos en mesa</option><option>POS y pantalla de cocina</option><option>Reservaciones</option><option>Web y app con mi marca</option><option>Migrar desde GloriaFood</option><option>Todo el paquete</option></select></label><button type="submit" class="z1c btn">Quiero mi prueba gratis</button><p class="z1d">Sin tarjeta de crédito. Al enviar aceptas nuestro aviso de privacidad.</p></form></div></div></div></div></section><footer class="z6c">© 2026 RooMéxico · contacto@roomexico.com · WhatsApp 55 8797 0210 · <a href="#">Aviso de privacidad</a></footer></div>
+<script>
+document.addEventListener('click',function(e){
+ var b=e.target.closest('.billbtn');
+ if(b){var sec=b.closest('section');var a=b.dataset.b==='a';
+  sec.querySelectorAll('.billbtn').forEach(function(x){var on=x===b;x.setAttribute('aria-pressed',on);x.style.background=on?'#141414':'transparent';x.style.color=on?'#FBFAF7':'#141414';});
+  sec.querySelectorAll('.bill').forEach(function(s){s.textContent=a?s.dataset.a:s.dataset.m;});}
+});
+document.addEventListener('submit',function(e){var f=e.target;var w=f.closest('.f-wrap');if(!w)return;
+ e.preventDefault();if(!f.checkValidity()){f.reportValidity();return;}
+ setTimeout(function(){w.hidden=true;var ok=w.parentNode.querySelector('.f-ok');if(ok)ok.hidden=false;},50);});
+</script>
+</body>
+</html>
