@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<!-- BASE:START (managed by Coding Agent — do not edit) -->
+<base href="/roomexico/informacion/">
+<!-- BASE:END -->
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+<!-- SEO Meta Tags -->
+<title>Alternativa a GloriaFood, preguntas frecuentes y contacto · RooMéxico</title>
+<meta name="description" content="GloriaFood se retira en marzo de 2027: migra tu restaurante a RooMéxico sin dejar de vender. Preguntas frecuentes y contacto." />
+<meta property="og:title" content="Alternativa a GloriaFood, preguntas frecuentes y contacto · RooMéxico" />
+<meta property="og:description" content="GloriaFood se retira en marzo de 2027: migra tu restaurante a RooMéxico sin dejar de vender. Preguntas frecuentes y contacto." />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Alternativa a GloriaFood, preguntas frecuentes y contacto · RooMéxico" />
+<meta name="twitter:description" content="GloriaFood se retira en marzo de 2027: migra tu restaurante a RooMéxico sin dejar de vender. Preguntas frecuentes y contacto." />
+<!-- End SEO Meta Tags -->
+<script data-lp-token-hydrate>
+(function(){try{
+  var slug="lp-mxjkq1b3-pxzuo";
+  var SITEK="";
+  var SK='lp_access_'+slug;
+  var map={access_token:'lp_pw_',allowlist_access_token:'lp_al_',pin_access_token:'lp_pin_',paywall_access_token:'lp_paid_'};
+  function siteTok(){try{return SITEK?localStorage.getItem(SITEK):null;}catch(e){return null;}}
+  var u=new URL(location.href);var found=null;var changed=false;
+  var PINP=true;
+  if(!PINP){try{localStorage.removeItem('lp_pin_'+slug);if(SITEK)localStorage.removeItem(SITEK);}catch(e){}}
+  Object.keys(map).forEach(function(p){var v=u.searchParams.get(p);if(v){found=v;try{if(PINP||p!=='pin_access_token'){localStorage.setItem(map[p]+slug,v);if(SITEK&&p==='pin_access_token')localStorage.setItem(SITEK,v);}}catch(e){}if(p==='pin_access_token'){try{sessionStorage.setItem('lp_fresh_'+slug,'1');}catch(e){}}u.searchParams.delete(p);changed=true;}});
+  if(found){try{sessionStorage.setItem(SK,found);}catch(e){}}
+  else{try{if(!sessionStorage.getItem(SK)){var t=localStorage.getItem('lp_pw_'+slug)||localStorage.getItem('lp_al_'+slug)||localStorage.getItem('lp_pin_'+slug)||localStorage.getItem('lp_paid_'+slug)||siteTok();if(t)sessionStorage.setItem(SK,t);}}catch(e){}}
+  if(changed){try{history.replaceState(null,'',u.toString());}catch(e){}}
+  function getTok(){try{return sessionStorage.getItem(SK)||localStorage.getItem('lp_pw_'+slug)||localStorage.getItem('lp_al_'+slug)||localStorage.getItem('lp_pin_'+slug)||localStorage.getItem('lp_paid_'+slug)||siteTok();}catch(e){return null;}}
+  function needsToken(url,method){if(!url)return false;var s=String(url);var m=(method||'GET').toUpperCase();var isSheetWrite=(m==='POST'||m==='PATCH'||m==='PUT'||m==='DELETE')&&/\/sheet-rows(\/|$|\?)/.test(s);var isSheetRead=/\/sheet-data(\/|$|\?)/.test(s);var isLlm=/\/api\/landing-pages\/public\/[^/]+\/(llm|llm-config)(\/|$|\?)/.test(s);return isSheetWrite||isSheetRead||isLlm;}
+  if(window.fetch){var _f=window.fetch;window.fetch=function(input,init){try{var url=typeof input==='string'?input:(input&&input.url)||'';var method=(init&&init.method)||(input&&input.method)||'GET';if(needsToken(url,method)){var tok=getTok();if(tok){init=init||{};var h=new Headers(init.headers||(typeof input!=='string'?input.headers:undefined)||{});if(!h.has('X-Landing-Page-Token'))h.set('X-Landing-Page-Token',tok);init.headers=h;}}}catch(e){}return _f.call(this,input,init);};}
+  if(window.XMLHttpRequest){var _o=XMLHttpRequest.prototype.open;var _s=XMLHttpRequest.prototype.send;XMLHttpRequest.prototype.open=function(m,u){this.__lpM=m;this.__lpU=u;return _o.apply(this,arguments);};XMLHttpRequest.prototype.send=function(){try{if(needsToken(this.__lpU,this.__lpM)){var tok=getTok();if(tok)this.setRequestHeader('X-Landing-Page-Token',tok);}}catch(e){}return _s.apply(this,arguments);};}
+}catch(e){}})();
+</script>
+
+<script data-field-replace>
+(function(){
+  var params=new URLSearchParams(window.location.search);
+  var fields={};
+  var paramMap={
+    'first_name':'firstName','last_name':'lastName','full_name':'fullName',
+    'email':'email','phone':'phone','company':'company',
+    'city':'city','state':'state','country':'country'
+  };
+  var skipTags={'SCRIPT':1,'STYLE':1,'NOSCRIPT':1,'TEXTAREA':1,'CODE':1,'PRE':1};
+  var hasUrlFields=false;
+  for(var p in paramMap){
+    var v=params.get(p);
+    if(v){fields[paramMap[p]]=v;hasUrlFields=true;}
+  }
+  var contactId=params.get('contact_id');
+  function esc(s){
+    if(!s)return s;
+    var d=document.createElement('div');
+    d.appendChild(document.createTextNode(s));
+    return d.innerHTML;
+  }
+  function doReplace(data){
+    var r={};
+    r['{{full_name}}']=esc(((data.firstName||'')+' '+(data.lastName||'')).trim()||((data.fullName||data.name)||''));
+    r['{{first_name}}']=esc(data.firstName||(data.name?data.name.split(' ')[0]:'')||'');
+    r['{{last_name}}']=esc(data.lastName||(data.name&&data.name.indexOf(' ')>-1?data.name.substring(data.name.indexOf(' ')+1):'')||'');
+    r['{{email}}']=esc(data.email||'');
+    r['{{phone}}']=esc(data.phone||'');
+    r['{{company}}']=esc(data.company||'');
+    r['{{city}}']=esc(data.city||'');
+    r['{{state}}']=esc(data.state||'');
+    r['{{country}}']=esc(data.country||'');
+    r['{{date}}']=new Date().toLocaleDateString();
+    r['{{time}}']=new Date().toLocaleTimeString();
+    r['{{location}}']=[data.city,data.state,data.country].filter(Boolean).join(', ');
+    r['{{tracking_id}}']=esc(data.trackingId||'');
+    r['{{lastClickedProduct}}']=esc(data.lastClickedProduct||'');
+    r['{{lastProductClickDate}}']=esc(data.lastProductClickDate||'');
+    r['{{lastClickedProductPrice}}']=esc(data.lastClickedProductPrice||'');
+    r['{{lastClickedProductURL}}']=esc(data.lastClickedProductURL||'');
+    r['{{productsClickedCount}}']=esc(data.productsClickedCount||'0');
+    r['{{ip_address}}']=esc(data.ipAddress||'');
+    r['{{ip}}']=esc(data.ipAddress||'');
+    if(data.customFields){
+      for(var k in data.customFields){
+        r['{{'+k+'}}']=esc(String(data.customFields[k]||''));
+      }
+    }
+    params.forEach(function(v,k){
+      if(!paramMap[k]&&k!=='contact_id'&&k!=='page_id'&&k.indexOf('utm_')!==0){
+        r['{{'+k+'}}']=esc(v);
+      }
+    });
+    var hasValues=false;
+    for(var key in r){if(r[key]){hasValues=true;break;}}
+    if(!hasValues)return;
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{
+      acceptNode:function(n){
+        var p=n.parentNode;
+        if(p&&skipTags[p.nodeName])return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    var node;
+    while(node=walker.nextNode()){
+      var txt=node.nodeValue;
+      if(txt&&txt.indexOf('{{')>-1){
+        var changed=txt;
+        for(var ph in r){
+          if(r[ph]&&changed.indexOf(ph)>-1){
+            changed=changed.split(ph).join(r[ph]);
+          }
+        }
+        if(changed!==txt)node.nodeValue=changed;
+      }
+    }
+    var attrs=['value','placeholder','content','alt','title'];
+    attrs.forEach(function(attr){
+      var els=document.querySelectorAll('['+attr+'*="{{"]');
+      for(var i=0;i<els.length;i++){
+        var tag=els[i].tagName;
+        if(skipTags[tag])continue;
+        var val=els[i].getAttribute(attr);
+        if(val){
+          var nv=val;
+          for(var ph in r){
+            if(r[ph]&&nv.indexOf(ph)>-1){
+              nv=nv.split(ph).join(r[ph]);
+            }
+          }
+          if(nv!==val)els[i].setAttribute(attr,nv);
+        }
+      }
+    });
+  }
+  function run(){
+    if(contactId){
+      var xhr=new XMLHttpRequest();
+      xhr.open('GET','https://app.jugodelimon.com.mx/api/landing/context/'+encodeURIComponent(contactId)+'?page_id=10637');
+      xhr.onload=function(){
+        if(xhr.status===200){
+          try{
+            var resp=JSON.parse(xhr.responseText);
+            if(resp.success&&resp.contact){
+              var merged=resp.contact;
+              for(var k in fields){merged[k]=fields[k];}
+              doReplace(merged);
+              return;
+            }
+          }catch(e){}
+        }
+        if(hasUrlFields)doReplace(fields);
+      };
+      xhr.onerror=function(){if(hasUrlFields)doReplace(fields);};
+      xhr.send();
+    }else if(hasUrlFields){
+      doReplace(fields);
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}
+  else{run();}
+})();
+</script>
+<script data-payment>
+(function(){
+  var slug='rh3UV4439';
+  var apiBase='https://app.jugodelimon.com.mx';
+  var successSubtext='';var successBtnLabel='Continue';var successBtnColor='#16a34a';var successRedirect='';
+  function findEmail(){
+    var ids=['email','emailAddress','buyer-email','buyerEmail','user-email','userEmail','checkout-email','customer-email','contact-email'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.includes('@'))return el.value.trim();}
+    var inputs=document.querySelectorAll('input[type="email"],input[name*="email"],input[placeholder*="email"],input[placeholder*="Email"]');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.includes('@'))return inputs[j].value.trim();}
+    return '';
+  }
+  function findName(){
+    var ids=['name','fullName','full-name','buyer-name','buyerName','customer-name','userName','user-name'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value)return el.value.trim();}
+    var inputs=document.querySelectorAll('input[name*="name"]:not([name*="email"]):not([type="email"]),input[placeholder*="name"]:not([placeholder*="email"]):not([type="email"]),input[placeholder*="Name"]:not([type="email"])');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value)return inputs[j].value.trim();}
+    return '';
+  }
+  function findPhone(){var ids=['phone','phoneNumber','phone-number','tel','telephone','mobile','mobileNumber','cell','contact-phone','buyer-phone'];for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.trim())return el.value.trim();}var inputs=document.querySelectorAll('input[type="tel"],input[name*="phone"],input[name*="tel"],input[name*="mobile"],input[placeholder*="phone"],input[placeholder*="Phone"]');for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.trim())return inputs[j].value.trim();}return '';}
+  var __realProcessPayment=function(a,b,c,d,e){
+    var amountCents,email,productName,productDescription,customerName,quantity;
+    if(a&&typeof a==='object'){
+      amountCents=a.amountCents;email=a.email;productName=a.productName;
+      productDescription=a.productDescription||'';customerName=a.name||'';quantity=a.quantity||1;
+    }else{
+      amountCents=typeof a==='number'?a:0;productName=typeof b==='string'?b:'';
+      productDescription=typeof c==='string'?c:'';email='';customerName='';quantity=1;
+    }
+    if(!email)email=findEmail();
+    if(!customerName)customerName=findName();
+    var phone=findPhone();
+    if(!productName){alert('Product name is required.');return Promise.reject('no_product_name');}
+    if(!amountCents||amountCents<100){alert('Amount must be at least $1.00');return Promise.reject('invalid_amount');}
+    if(!email){alert('Please enter your email address.');return Promise.reject('no_email');}
+    var successBase=window.location.href.split('?')[0];
+    var __pLoc=(document.documentElement.lang||navigator.language||'en');
+    return fetch(apiBase+'/api/landing-pages/public/'+slug+'/payment/checkout',{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({email:email,name:customerName,phone:phone||'',amountCents:amountCents,productName:productName,productDescription:productDescription,quantity:quantity,locale:__pLoc,successUrl:successBase+'?payment=success&product='+encodeURIComponent(productName)+'&session_id={CHECKOUT_SESSION_ID}',cancelUrl:successBase+'?payment=cancelled'})
+    }).then(function(r){return r.json();}).then(function(d){
+      if(d.checkoutUrl){window.location.href=d.checkoutUrl;}
+      else{alert(d.error||'Failed to process payment');throw new Error(d.error);}
+    });
+  };
+  Object.defineProperty(window,'__processPayment',{value:__realProcessPayment,writable:false,configurable:false});
+  document.addEventListener('DOMContentLoaded',function(){
+    var urlParams=new URLSearchParams(window.location.search);
+    if(urlParams.get('payment')==='success'){
+      var sidP=urlParams.get('session_id');
+      if(sidP){try{fetch(apiBase+'/api/landing-pages/public/'+slug+'/checkout/confirm',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sessionId:sidP})}).catch(function(){});}catch(e){}}
+      var pName=urlParams.get('product')||'your item';
+      var overlay=document.createElement('div');overlay.id='payment-success-overlay';
+      overlay.style.cssText='position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999999;font-family:system-ui,-apple-system,sans-serif;';
+      function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+      var subTxt=successSubtext||('Thank you for purchasing '+pName+'.');
+      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;background:color-mix(in srgb,'+successBtnColor+' 12%,white);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="'+successBtnColor+'" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Payment Successful!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-pay-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
+      document.body.appendChild(overlay);
+      var pBtn=document.getElementById('lp-pay-success-btn');
+      if(pBtn){pBtn.addEventListener('click',function(){if(successRedirect){window.location.href=successRedirect;}else{overlay.remove();window.history.replaceState({},'',window.location.pathname);}});}
+    }
+  });
+})();
+</script>
+<script data-cart>
+(function(){
+  var slug='rh3UV4439';
+  var apiBase='https://app.jugodelimon.com.mx';
+  var successSubtext='';var successBtnLabel='Continue';var successBtnColor='#16a34a';var successRedirect='';
+  function findCartEmail(){
+    var ids=['email','emailAddress','buyer-email','buyerEmail','user-email','userEmail','checkout-email','customer-email','contact-email'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.includes('@'))return el.value.trim();}
+    var inputs=document.querySelectorAll('input[type="email"],input[name*="email"],input[placeholder*="email"],input[placeholder*="Email"]');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.includes('@'))return inputs[j].value.trim();}
+    return '';
+  }
+  function findCartName(){
+    var ids=['name','fullName','full-name','buyer-name','buyerName','customer-name','userName','user-name'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value)return el.value.trim();}
+    var inputs=document.querySelectorAll('input[name*="name"]:not([name*="email"]):not([type="email"]),input[placeholder*="name"]:not([placeholder*="email"]):not([type="email"]),input[placeholder*="Name"]:not([type="email"])');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value)return inputs[j].value.trim();}
+    return '';
+  }
+  function findCartPhone(){var ids=['phone','phoneNumber','phone-number','tel','telephone','mobile','mobileNumber','cell','contact-phone','buyer-phone'];for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.trim())return el.value.trim();}var inputs=document.querySelectorAll('input[type="tel"],input[name*="phone"],input[name*="tel"],input[name*="mobile"],input[placeholder*="phone"],input[placeholder*="Phone"]');for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.trim())return inputs[j].value.trim();}return '';}
+  var __realCart=function(arg){
+    var items, email='', customerName='', successUrl, cancelUrl, currency;
+    if(Array.isArray(arg)){items=arg;}
+    else if(arg&&typeof arg==='object'){
+      items=arg.items;email=arg.email||'';customerName=arg.name||arg.customerName||'';
+      successUrl=arg.successUrl;cancelUrl=arg.cancelUrl;currency=arg.currency;
+    }
+    if(!Array.isArray(items)||items.length===0){alert('No items in cart.');return Promise.reject('no_items');}
+    var cleanItems=[];var totalCents=0;
+    for(var i=0;i<items.length;i++){
+      var it=items[i];if(!it||typeof it!=='object'){alert('Invalid item at position '+i);return Promise.reject('bad_item');}
+      var nm=typeof it.name==='string'?it.name.trim():'';
+      if(!nm){alert('Item '+(i+1)+' is missing a name.');return Promise.reject('no_name');}
+      var amt=typeof it.amountCents==='number'?it.amountCents:(typeof it.amount==='number'?Math.round(it.amount*100):NaN);
+      if(!isFinite(amt)||amt<1){alert('Item "'+nm+'" needs a valid amount in cents.');return Promise.reject('bad_amount');}
+      var qty=(typeof it.quantity==='number'&&it.quantity>0)?Math.floor(it.quantity):1;
+      cleanItems.push({name:nm,description:it.description||'',amountCents:amt,quantity:qty});
+      totalCents+=amt*qty;
+    }
+    if(totalCents<50){alert('Cart total must be at least $0.50');return Promise.reject('total_too_low');}
+    if(!email)email=findCartEmail();
+    if(!customerName)customerName=findCartName();
+    var cartPhone=findCartPhone();
+    if(!email){var p=window.prompt('Enter your email for the receipt:','');if(p&&p.indexOf('@')>-1){email=p.trim();}else{alert('An email address is required to complete checkout.');return Promise.reject('no_email');}}
+    var successBase=window.location.href.split('?')[0];
+    var body={email:email,name:customerName,items:cleanItems,locale:(document.documentElement.lang||navigator.language||'en')};
+    if(currency)body.currency=currency;
+    if(cartPhone)body.phone=cartPhone;
+    body.successUrl=successUrl||(successBase+'?cart=success&email='+encodeURIComponent(email)+'&session_id={CHECKOUT_SESSION_ID}');
+    body.cancelUrl=cancelUrl||(successBase+'?cart=cancelled');
+    return fetch(apiBase+'/api/landing-pages/public/'+slug+'/cart/checkout',{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify(body)
+    }).then(function(r){return r.json();}).then(function(d){
+      if(d.checkoutUrl){window.location.href=d.checkoutUrl;}
+      else{alert(d.error||'Failed to process checkout');throw new Error(d.error);}
+    });
+  };
+  try{Object.defineProperty(window,'__processCart',{value:__realCart,writable:false,configurable:false});}catch(e){window.__processCart=__realCart;}
+  document.addEventListener('DOMContentLoaded',function(){
+    var urlParams=new URLSearchParams(window.location.search);
+    if(urlParams.get('cart')==='success'){
+      var sidC=urlParams.get('session_id');
+      if(sidC){try{fetch(apiBase+'/api/landing-pages/public/'+slug+'/checkout/confirm',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sessionId:sidC})}).catch(function(){});}catch(e){}}
+      if(document.getElementById('payment-success-overlay')||document.getElementById('donation-success-overlay')||document.getElementById('cart-success-overlay'))return;
+      var overlay=document.createElement('div');overlay.id='cart-success-overlay';
+      overlay.style.cssText='position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999999;font-family:system-ui,-apple-system,sans-serif;';
+      function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+      var subTxt=successSubtext||'Thank you for your order.';
+      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;background:color-mix(in srgb,'+successBtnColor+' 12%,white);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="'+successBtnColor+'" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Order Confirmed!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-cart-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
+      document.body.appendChild(overlay);
+      var cBtn=document.getElementById('lp-cart-success-btn');
+      if(cBtn){cBtn.addEventListener('click',function(){if(successRedirect){window.location.href=successRedirect;}else{overlay.remove();window.history.replaceState({},'',window.location.pathname);}});}
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="z0"><header class="z1"><div class="z2"><a class="z3" href="../" aria-label="RooMéxico, inicio"><img class="z4" src="https://app.jugodelimon.com.mx/objects/quick-uploads/2494/46b1ba8e2ebe5954.png" alt="RooMéxico · Restaurant Online Ordering México"></a><nav class="z5" aria-label="Principal"><div class="dd"><a class="z6" href="../soluciones/">Soluciones ▾</a><div class="z7 ddm"><a class="z8" href="../soluciones/">Pedidos en línea</a><a class="z8" href="../soluciones/#p-MenuQR">Menú digital QR</a><a class="z8" href="../soluciones/#p-PosCocina">POS y pantalla de cocina</a><a class="z8" href="../soluciones/#p-Reservaciones">Reservaciones</a><a class="z8" href="../soluciones/#p-WebApp">Página web y app</a><a class="z8" href="../soluciones/#p-Lealtad">Lealtad y marketing</a></div></div><a class="z9" href="../#p-Precios">Precios</a><div class="dd"><a class="z6" href="../ciudades/">Ciudades ▾</a><div class="za ddm"><a class="zb" href="../ciudades/">Pedidos en línea para restaurantes en Ciudad de México</a><a class="zb" href="../ciudades/#p-NuevoLeon">Pedidos en línea para restaurantes en Nuevo León</a><a class="zb" href="../ciudades/#p-Jalisco">Pedidos en línea para restaurantes en Jalisco</a><a class="zb" href="../ciudades/#p-Queretaro">Pedidos en línea para restaurantes en Querétaro</a><a class="zb" href="../ciudades/#p-Puebla">Pedidos en línea para restaurantes en Puebla</a><a class="zb" href="../ciudades/#p-Veracruz">Pedidos en línea para restaurantes en Veracruz</a><a class="zb" href="../ciudades/#p-QuintanaRoo">Pedidos en línea para restaurantes en Quintana Roo</a></div></div><a class="z9" href="#">Migrar de GloriaFood</a><a class="z9" href="#p-FAQ">Preguntas</a><a class="z9" href="#p-Contacto">Contacto</a></nav><a class="zc btn" href="../prueba-gratis/">Prueba gratis 7 días</a></div></header><div class="pg" id="p-FAQ"><section class="zd"><nav class="ze" aria-label="Ruta"><a class="zf" href="../">Inicio</a><span aria-hidden="true">/</span><span class="z10" aria-current="page">Preguntas frecuentes</span></nav><div class="z11"><div class="z12"><span class="z13 in">Centro de ayuda</span><h1 class="z14 in">Preguntas <span class="z15 sf">frecuentes</span></h1><p class="z16 in">Todo lo que un dueño de restaurante pregunta antes de empezar a vender en línea con RooMéxico.</p><div class="z17 in"><a class="z18 btn" href="../prueba-gratis/">Prueba 7 días gratis</a><a class="z19 btn" href="https://wa.me/525587970210?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20RooM%C3%A9xico%20para%20mi%20restaurante">WhatsApp</a></div></div></div></section><section class="z1a"><div class="z1b"><h2 class="z1c">General</h2><div class="z1d"><div class="z1e rv"><h3 class="z1f">¿Qué es RooMéxico?</h3><p class="z20">Un sistema de pedidos en línea y punto de venta para restaurantes en México: menú QR, pedidos para llevar y a domicilio, reservaciones, pantalla de cocina, lealtad, web y app con tu marca, sin comisión por pedido.</p></div><div class="z1e rv"><h3 class="z1f">¿Para qué tipo de negocios sirve?</h3><p class="z20">Restaurantes, taquerías, pizzerías, cafeterías, bares, food trucks, cocinas fantasma, banquetes, comida rápida y hoteles.</p></div><div class="z1e rv"><h3 class="z1f">¿Quién está detrás de RooMéxico?</h3><p class="z20">RooMéxico es una solución de Social Media México Consultoría, agencia de marketing digital en la Ciudad de México que trabaja desde 2011.</p></div><div class="z1e rv"><h3 class="z1f">¿En qué ciudades trabajan?</h3><p class="z20">En todo México. La implementación es remota y tenemos páginas para CDMX, Nuevo León, Jalisco, Querétaro, Puebla, Veracruz y Quintana Roo.</p></div></div></div><div class="z1b"><h2 class="z1c">Precios y pagos</h2><div class="z1d"><div class="z1e rv"><h3 class="z1f">¿Cuánto cuesta?</h3><p class="z20">Desde $339 MXN + IVA al mes o $3,390 al año por sucursal. Los precios tienen base en USD y pueden actualizarse según el tipo de cambio.</p></div><div class="z1e rv"><h3 class="z1f">¿Cobran comisión por pedido?</h3><p class="z20">No. Solo pagas tu plan fijo. Tu pasarela de pago cobra su comisión normal por transacción.</p></div><div class="z1e rv"><h3 class="z1f">¿Hay prueba gratis?</h3><p class="z20">Sí, 7 días sin tarjeta de crédito.</p></div><div class="z1e rv"><h3 class="z1f">¿Con qué cobro a mis clientes?</h3><p class="z20">Con la pasarela que prefieras, como Mercado Pago o Stripe, además de efectivo contra entrega. El dinero llega directo a tu cuenta.</p></div></div></div><div class="z1b"><h2 class="z1c">Implementación</h2><div class="z1d"><div class="z1e rv"><h3 class="z1f">¿Necesito saber de tecnología?</h3><p class="z20">No. Te acompañamos en la configuración y administras tu menú desde el celular.</p></div><div class="z1e rv"><h3 class="z1f">¿Cuánto tardo en empezar a vender?</h3><p class="z20">La plataforma se puede activar el mismo día; el tiempo depende de qué tan listo tengas tu menú y fotos.</p></div><div class="z1e rv"><h3 class="z1f">¿Necesito equipo especial?</h3><p class="z20">No. Funciona en el celular, tablet o computadora que ya tienes.</p></div><div class="z1e rv"><h3 class="z1f">¿Me dan soporte?</h3><p class="z20">Sí, por WhatsApp de lunes a viernes de 10:00 a 18:00 h, con respaldo del soporte oficial de la plataforma.</p></div></div></div><div class="z1b"><h2 class="z1c">Funciones</h2><div class="z1d"><div class="z1e rv"><h3 class="z1f">¿Puedo seguir en Uber Eats o DiDi Food?</h3><p class="z20">Sí. La plataforma se integra con apps de delivery; RooMéxico te ayuda a que tus clientes frecuentes te compren directo.</p></div><div class="z1e rv"><h3 class="z1f">¿Tiene reservaciones?</h3><p class="z20">Sí, en los planes Crecimiento y Premium, con recordatorios automáticos y lista de espera.</p></div><div class="z1e rv"><h3 class="z1f">¿Puedo tener mi propia app?</h3><p class="z20">Sí, en el plan Premium, para Android e iOS con tu marca.</p></div><div class="z1e rv"><h3 class="z1f">¿Sirve para varias sucursales?</h3><p class="z20">Sí. Cada plan es por sucursal; para cadenas armamos una propuesta a la medida.</p></div></div></div><div class="z1b"><h2 class="z1c">GloriaFood</h2><div class="z1d"><div class="z1e rv"><h3 class="z1f">¿Qué pasa con GloriaFood?</h3><p class="z20">GloriaFood se retira en marzo de 2027. Migramos tu restaurante a RooMéxico para que sigas vendiendo.</p></div><div class="z1e rv"><h3 class="z1f">¿Pierdo mi menú?</h3><p class="z20">No. Migramos tu menú, precios y fotos.</p></div></div></div></section><section class="z21"><div class="z22 rv"><div class="z23"><h2 class="z24">¿No encontraste tu respuesta? <span class="z25 sf">Pregúntanos.</span></h2><p class="z26">Escríbenos por WhatsApp o agenda una videollamada de 30 minutos.</p><div class="z27"><a class="z28 btn" href="https://calendly.com/socialmediamexico/video-llamada-30">Agendar demo</a><a class="z29 btn" href="https://wa.me/525587970210?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20RooM%C3%A9xico%20para%20mi%20restaurante">WhatsApp 55 8797 0210</a></div><span class="z2a">contacto@roomexico.com · Lunes a viernes, 10:00 a 18:00 h</span></div><div class="z2b"><div class="z2c"><div class="f-ok" hidden><div class="z2d"><h3 class="z2e">¡Gracias! Ya recibimos tus datos.</h3><p class="z2f">Te escribimos por WhatsApp en horario laboral para activar tu prueba de 7 días.</p></div></div><div class="f-wrap"><form class="z30"><h3 class="z31">Solicita tu demo gratis</h3><label class="z32">Nombre<input class="z33" type="text" name="name" required autocomplete="name"></label><label class="z32">Nombre del restaurante<input class="z33" type="text" name="restaurant" required autocomplete="organization"></label><div class="z27"><label class="z34">WhatsApp<input class="z33" type="tel" name="phone" required autocomplete="tel"></label><label class="z34">Ciudad<input class="z33" type="text" name="city" autocomplete="address-level2"></label></div><label class="z32">Correo<input class="z33" type="email" name="email" autocomplete="email"></label><label class="z32">¿Qué te interesa?<select class="z35" name="interest"><option>Pedidos en línea y delivery</option><option>Menú QR y pedidos en mesa</option><option>POS y pantalla de cocina</option><option>Reservaciones</option><option>Web y app con mi marca</option><option>Migrar desde GloriaFood</option><option>Todo el paquete</option></select></label><button type="submit" class="z36 btn">Quiero mi prueba gratis</button><p class="z37">Sin tarjeta de crédito. Al enviar aceptas nuestro aviso de privacidad.</p></form></div></div></div></div></section></div><div class="pg" id="p-Contacto"><section class="zd"><nav class="ze" aria-label="Ruta"><a class="zf" href="../">Inicio</a><span aria-hidden="true">/</span><span class="z10" aria-current="page">Contacto</span></nav><div class="z11"><div class="z12"><span class="z13 in">Contacto</span><h1 class="z14 in">Hablemos de <span class="z15 sf">tu restaurante.</span></h1><p class="z16 in">Cuéntanos cómo vendes hoy y te decimos cómo vender más, sin comisiones. Atendemos restaurantes en todo México.</p><div class="z17 in"><a class="z18 btn" href="../prueba-gratis/">Prueba 7 días gratis</a><a class="z19 btn" href="https://wa.me/525587970210?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20RooM%C3%A9xico%20para%20mi%20restaurante">WhatsApp</a></div></div></div></section><section class="z38"><div class="z39"><a class="z3a lift" href="https://wa.me/525587970210?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20RooM%C3%A9xico%20para%20mi%20restaurante"><span class="z3b">WhatsApp</span><span class="z3c">55 8797 0210</span><span class="z3d">Respuesta en horario laboral</span></a><a class="z3a lift" href="mailto:contacto@roomexico.com"><span class="z3b">Correo</span><span class="z3c">contacto@roomexico.com</span><span class="z3d">Para cotizaciones y soporte</span></a><a class="z3a lift" href="https://calendly.com/socialmediamexico/video-llamada-30"><span class="z3b">Videollamada</span><span class="z3c">Agenda 30 minutos</span><span class="z3d">Demo con un especialista</span></a><div class="z3a"><span class="z3b">Horario</span><span class="z3c">Lunes a viernes</span><span class="z3d">10:00 a 18:00 h, hora del centro</span></div></div><div class="z3e"><div class="z2c"><div class="f-ok" hidden><div class="z2d"><h3 class="z2e">¡Gracias! Ya recibimos tus datos.</h3><p class="z2f">Te escribimos por WhatsApp en horario laboral.</p></div></div><div class="f-wrap"><form class="z30"><h3 class="z31">Escríbenos</h3><label class="z32">Nombre<input class="z33" type="text" name="name" required autocomplete="name"></label><label class="z32">Nombre del restaurante<input class="z33" type="text" name="restaurant" required autocomplete="organization"></label><div class="z27"><label class="z34">WhatsApp<input class="z33" type="tel" name="phone" required autocomplete="tel"></label><label class="z34">Ciudad<input class="z33" type="text" name="city" autocomplete="address-level2"></label></div><label class="z32">Correo<input class="z33" type="email" name="email" autocomplete="email"></label><label class="z32">¿Qué te interesa?<select class="z35" name="interest"><option>Pedidos en línea y delivery</option><option>Menú QR y pedidos en mesa</option><option>POS y pantalla de cocina</option><option>Reservaciones</option><option>Web y app con mi marca</option><option>Migrar desde GloriaFood</option><option>Todo el paquete</option></select></label><button type="submit" class="z36 btn">Enviar</button><p class="z37">Al enviar aceptas nuestro aviso de privacidad.</p></form></div></div></div></section><section class="z3f"><div class="z40"><div class="z41 rv"><h2 class="z42">Antes de <span class="sf">escribirnos</span></h2><p class="z43">¿Otra duda? Escríbenos por WhatsApp de lunes a viernes, de 10:00 a 18:00 h.</p></div><div class="z44"><div class="z45 rv"><h3 class="z46">¿Cuánto tardan en responder?</h3><p class="z20">Respondemos por WhatsApp y correo de lunes a viernes, de 10:00 a 18:00 h.</p></div><div class="z45 rv"><h3 class="z46">¿Tienen oficinas en mi ciudad?</h3><p class="z20">Nuestra base está en la Ciudad de México y atendemos a restaurantes de todo el país por videollamada y WhatsApp.</p></div><div class="z45 rv"><h3 class="z46">¿La demo tiene costo?</h3><p class="z20">No. La demo de 30 minutos y la prueba de 7 días son gratis.</p></div></div></div></section></div><div class="pg" id="p-GloriaFood"><section class="zd"><nav class="ze" aria-label="Ruta"><a class="zf" href="../">Inicio</a><span aria-hidden="true">/</span><span class="z10" aria-current="page">Alternativa a GloriaFood</span></nav><div class="z11"><div class="z12"><span class="z13 in">GloriaFood se retira en marzo de 2027</span><h1 class="z14 in">La alternativa a GloriaFood para <span class="z15 sf">no dejar de vender.</span></h1><p class="z16 in">Te migramos a RooMéxico con tu menú, tus fotos y tu operación, sin dejar de recibir pedidos. Y ganas herramientas que GloriaFood no tenía.</p><div class="z17 in"><a class="z18 btn" href="https://wa.me/525587970210?text=Hola%2C%20uso%20GloriaFood%20y%20quiero%20migrar%20mi%20restaurante%20con%20RooM%C3%A9xico">Quiero migrar mi restaurante</a><a class="z19 btn" href="../prueba-gratis/">Prueba 7 días gratis</a></div></div><div class="z47"><div class="z48 in"><img class="z49" src="https://app.jugodelimon.com.mx/objects/quick-uploads/2494/8824a3c35524aca2.jpg" alt="Chef con pizarrón de RooMéxico, Restaurant Online Ordering México" loading="lazy"></div><div class="z4a in"><span class="z4b">En pocas palabras</span><p class="z4c">Si usas GloriaFood, necesitas cambiarte antes de marzo de 2027. RooMéxico migra tu menú y tu operación a una plataforma sin comisiones con POS, pantalla de cocina, inventario, lealtad y app propia, con soporte en español.</p></div></div></div></section><section class="z4d"><div class="z4e rv"><span class="z13">Migración sin estrés</span><h2 class="z42">Así te cambiamos, <span class="sf">paso a paso.</span></h2></div><div class="z4f"><div class="z50 rv"><span class="z51">1</span><h3 class="z52">Agenda tu diagnóstico</h3><p class="z20">Revisamos tu cuenta de GloriaFood: menú, horarios, zonas y pagos.</p></div><div class="z50 rv"><span class="z51">2</span><h3 class="z52">Migramos tu menú</h3><p class="z20">Categorías, platillos, modificadores, precios y fotos.</p></div><div class="z50 rv"><span class="z51">3</span><h3 class="z52">Probamos en paralelo</h3><p class="z20">Hacemos pedidos de prueba sin apagar tu tienda actual.</p></div><div class="z50 rv"><span class="z51">4</span><h3 class="z52">Cambiamos enlaces y QR</h3><p class="z20">Actualizamos tu web, Google, redes y códigos QR.</p></div></div></section><section class="z53"><h2 class="z54">GloriaFood vs RooMéxico</h2><div class="z55 rv"><table class="z56"><thead><tr><th class="z57" scope="col">Función</th><th class="z58" scope="col">GloriaFood</th><th class="z59" scope="col">RooMéxico</th></tr></thead><tbody><tr><th class="z5a" scope="row">Pedidos en línea y menú</th><td class="z5b">Sí</td><td class="z5c">Sí</td></tr><tr><th class="z5a" scope="row">Reservaciones</th><td class="z5b">Sí</td><td class="z5c">Sí (plan Crecimiento)</td></tr><tr><th class="z5a" scope="row">POS y comandas (KOT)</th><td class="z5b">No</td><td class="z5c">Sí</td></tr><tr><th class="z5a" scope="row">Pantalla de cocina</th><td class="z5b">No</td><td class="z5c">Sí</td></tr><tr><th class="z5a" scope="row">Inventario</th><td class="z5b">No</td><td class="z5c">Sí (plan Crecimiento)</td></tr><tr><th class="z5a" scope="row">Programa de lealtad</th><td class="z5b">No</td><td class="z5c">Sí (plan Crecimiento)</td></tr><tr><th class="z5a" scope="row">App con tu marca</th><td class="z5b">Con costo adicional</td><td class="z5c">Sí (plan Premium)</td></tr><tr><th class="z5a" scope="row">Sigue operando después de marzo 2027</th><td class="z5b">No</td><td class="z5c">Sí</td></tr><tr><th class="z5a" scope="row">Soporte en español en México</th><td class="z5b">Limitado</td><td class="z5c">Sí, por WhatsApp</td></tr></tbody></table></div></section><section class="z5e"><div class="z5f"><div class="z60 lift rv"><h3 class="z61">Fuimos distribuidores de GloriaFood</h3><p class="z20">Conocemos la plataforma por dentro desde la pandemia, así que sabemos qué migrar y cómo.</p></div><div class="z60 lift rv"><h3 class="z61">Sin comisiones, igual que antes</h3><p class="z20">Mantienes un costo fijo, sin pagar por cada pedido.</p></div><div class="z60 lift rv"><h3 class="z61">Más herramientas</h3><p class="z20">POS, pantalla de cocina, inventario, lealtad, reservaciones y app propia en una sola plataforma.</p></div></div></section><section class="z3f"><div class="z40"><div class="z41 rv"><h2 class="z42">Preguntas sobre la <span class="sf">migración</span></h2><p class="z43">¿Otra duda? Escríbenos por WhatsApp de lunes a viernes, de 10:00 a 18:00 h.</p></div><div class="z44"><div class="z45 rv"><h3 class="z46">¿Cuándo deja de funcionar GloriaFood?</h3><p class="z20">GloriaFood se retira en marzo de 2027. Después de esa fecha tu restaurante dejará de recibir pedidos por esa plataforma.</p></div><div class="z45 rv"><h3 class="z46">¿Cuál es la mejor alternativa a GloriaFood en México?</h3><p class="z20">RooMéxico ofrece pedidos en línea sin comisión como GloriaFood, y además POS, pantalla de cocina, inventario, lealtad y app propia, con soporte en español desde México.</p></div><div class="z45 rv"><h3 class="z46">¿Pierdo mi menú al cambiarme?</h3><p class="z20">No. Migramos tu menú, categorías, precios y fotos a la nueva plataforma.</p></div><div class="z45 rv"><h3 class="z46">¿Dejo de recibir pedidos durante el cambio?</h3><p class="z20">No. Configuramos todo en paralelo y cambiamos tus enlaces y códigos QR cuando la nueva tienda está lista.</p></div><div class="z45 rv"><h3 class="z46">¿Cuánto cuesta cambiarme?</h3><p class="z20">Desde $339 MXN + IVA al mes por sucursal, con 7 días de prueba gratis.</p></div></div></div></section><section class="z21"><div class="z22 rv"><div class="z23"><h2 class="z24">Cámbiate antes de marzo <span class="z25 sf">y sigue vendiendo.</span></h2><p class="z26">Agenda tu diagnóstico de migración. Revisamos tu cuenta de GloriaFood y te decimos qué plan te conviene.</p><div class="z27"><a class="z28 btn" href="https://calendly.com/socialmediamexico/video-llamada-30">Agendar demo</a><a class="z29 btn" href="https://wa.me/525587970210?text=Hola%2C%20uso%20GloriaFood%20y%20quiero%20migrar%20mi%20restaurante%20con%20RooM%C3%A9xico">WhatsApp 55 8797 0210</a></div><span class="z2a">contacto@roomexico.com · Lunes a viernes, 10:00 a 18:00 h</span></div><div class="z2b"><div class="z2c"><div class="f-ok" hidden><div class="z2d"><h3 class="z2e">¡Gracias! Ya recibimos tus datos.</h3><p class="z2f">Te escribimos por WhatsApp en horario laboral.</p></div></div><div class="f-wrap"><form class="z30"><h3 class="z31">Agenda tu migración</h3><label class="z32">Nombre<input class="z33" type="text" name="name" required autocomplete="name"></label><label class="z32">Nombre del restaurante<input class="z33" type="text" name="restaurant" required autocomplete="organization"></label><div class="z27"><label class="z34">WhatsApp<input class="z33" type="tel" name="phone" required autocomplete="tel"></label><label class="z34">Ciudad<input class="z33" type="text" name="city" autocomplete="address-level2"></label></div><label class="z32">Correo<input class="z33" type="email" name="email" autocomplete="email"></label><button type="submit" class="z36 btn">Quiero migrar</button><p class="z37">Al enviar aceptas nuestro aviso de privacidad.</p></form></div></div></div></div></section></div><section class="z62"><div class="z63"><h2 class="z64">Destacados</h2><div class="z65" role="tablist" aria-label="Cobertura y soluciones"><button type="button" role="tab" class="z66 dtab" data-i="0" aria-selected="true">Estados principales</button><button type="button" role="tab" class="z67 dtab" data-i="1" aria-selected="false">Ciudades principales</button><button type="button" role="tab" class="z67 dtab" data-i="2" aria-selected="false">Ciudad de México</button><button type="button" role="tab" class="z67 dtab" data-i="3" aria-selected="false">Soluciones</button></div><div class="dpanel" data-i="0"><div class="z68" role="tabpanel"><div class="z69"><a class="z6a" href="../ciudades/">Ciudad de México</a><a class="z6b" href="../ciudades/">Sistema de pedidos para restaurantes en CDMX</a><a class="z6b" href="../ciudades/">Menú QR para restaurantes en CDMX</a><a class="z6b" href="../ciudades/">POS para restaurantes en CDMX</a></div><div class="z69"><a class="z6a" href="../ciudades/#p-NuevoLeon">Nuevo León</a><a class="z6b" href="../ciudades/#p-NuevoLeon">Sistema de pedidos para restaurantes en Nuevo León</a><a class="z6b" href="../ciudades/#p-NuevoLeon">Menú QR para restaurantes en Nuevo León</a><a class="z6b" href="../ciudades/#p-NuevoLeon">POS para restaurantes en Nuevo León</a></div><div class="z69"><a class="z6a" href="../ciudades/#p-Jalisco">Jalisco</a><a class="z6b" href="../ciudades/#p-Jalisco">Sistema de pedidos para restaurantes en Jalisco</a><a class="z6b" href="../ciudades/#p-Jalisco">Menú QR para restaurantes en Jalisco</a><a class="z6b" href="../ciudades/#p-Jalisco">POS para restaurantes en Jalisco</a></div><div class="z69"><a class="z6a" href="../ciudades/#p-Queretaro">Querétaro</a><a class="z6b" href="../ciudades/#p-Queretaro">Sistema de pedidos para restaurantes en Querétaro</a><a class="z6b" href="../ciudades/#p-Queretaro">Menú QR para restaurantes en Querétaro</a><a class="z6b" href="../ciudades/#p-Queretaro">POS para restaurantes en Querétaro</a></div><div class="z69"><a class="z6a" href="../ciudades/#p-Puebla">Puebla</a><a class="z6b" href="../ciudades/#p-Puebla">Sistema de pedidos para restaurantes en Puebla</a><a class="z6b" href="../ciudades/#p-Puebla">Menú QR para restaurantes en Puebla</a><a class="z6b" href="../ciudades/#p-Puebla">POS para restaurantes en Puebla</a></div><div class="z69"><a class="z6a" href="../ciudades/#p-Veracruz">Veracruz</a><a class="z6b" href="../ciudades/#p-Veracruz">Sistema de pedidos para restaurantes en Veracruz</a><a class="z6b" href="../ciudades/#p-Veracruz">Menú QR para restaurantes en Veracruz</a><a class="z6b" href="../ciudades/#p-Veracruz">POS para restaurantes en Veracruz</a></div><div class="z69"><a class="z6a" href="../ciudades/#p-QuintanaRoo">Quintana Roo</a><a class="z6b" href="../ciudades/#p-QuintanaRoo">Sistema de pedidos para restaurantes en Quintana Roo</a><a class="z6b" href="../ciudades/#p-QuintanaRoo">Menú QR para restaurantes en Quintana Roo</a><a class="z6b" href="../ciudades/#p-QuintanaRoo">POS para restaurantes en Quintana Roo</a></div></div></div><div class="dpanel" data-i="1" hidden><div class="z68" role="tabpanel"><div class="z69"><a class="z6a" href="../ciudades/#p-NuevoLeon">Monterrey</a><a class="z6b" href="../ciudades/#p-NuevoLeon">Pedidos en línea para restaurantes en Monterrey</a><a class="z6b" href="../ciudades/#p-NuevoLeon">Menú digital QR en Monterrey</a></div><div class="z69"><a class="z6a" href="../ciudades/#p-NuevoLeon">San Pedro Garza García</a><a class="z6b" href="../ciudades/#p-NuevoLeon">Pedidos en línea para restaurantes en San Pedro Garza García</a><a class="z6b" href="../ciudades/#p-NuevoLeon">Menú digital QR en San Pedro Garza García</a></div><div class="z69"><a class="z6a" href="../ciudades/#p-Jalisco">Guadalajara</a><a class="z6b" href="../ciudades/#p-Jalisco">Pedidos en línea para restaurantes en Guadalajara</a><a class="z6b" href="../ciudades/#p-Jalisco">Menú digital QR en Guadalajara</a></div><div class="z69"><a class="z6a" href="../ciudades/#p-Jalisco">Zapopan</a><a class="z6b" href="../ciudades/#p-Jalisco">Pedidos en línea para restaurantes en Zapopan</a><a class="z6b" href="../ciudades/#p-Jalisco">Menú digital QR en Zapopan</a></div><div class="z69"><a class="z6a" href="../ciudades/#p-Jalisco">Puerto Vallarta</a><a class="z6b" href="../ciudades/#p-Jalisco">Pedidos en línea para restaurantes en Puerto Vallarta</a><a class="z6b" href="../ciudades/#p-Jalisco">Menú digital QR en Puerto Vallarta</a></div><div class="z69"><a class="z6a" href="../ciudades/#p-Queretaro">Querétaro</a><a class="z6b" href="../ciudades/#p-Queretaro">Pedidos en línea para restaurantes en Querétaro</a><a class="z6b" href="../ciudades/#p-Queretaro">Menú digital QR en Querétaro</a></div><div class="z69"><a class="z6a" href="../ciudades/#p-Queretaro">Juriquilla</a><a class="z6b" href="../ciudades/#p-Queretaro">Pedidos en línea para restaurantes en Juriquilla</a><a class="z6b" href="../ciudades/#p-Queretaro">Menú digital QR en Juriquilla</a></div><div class="z69"><a class="z6a" href="../ciudades/#p-Puebla">Puebla</a><a class="z6b" href="../ciudades/#p-Puebla">Pedidos en línea para restaurantes en Puebla</a><a class="z6b" href="../ciudades/#p-Puebla">Menú digital QR en Puebla</a></div><div class="z69"><a class="z6a" href="../ciudades/#p-Puebla">Cholula</a><a class="z6b" href="../ciudades/#p-Puebla">Pedidos en línea para restaurantes en Cholula</a><a class="z6b" href="../ciudades/#p-Puebla">Menú digital QR en Cholula</a></div><div class="z69"><a class="z6a" href="../ciudades/#p-Veracruz">Veracruz</a><a class="z6b" href="../ciudades/#p-Veracruz">Pedidos en línea para restaurantes en Veracruz</a><a class="z6b" href="../ciudades/#p-Veracruz">Menú digital QR en Veracruz</a></div><div class="z69"><a class="z6a" href="../ciudades/#p-Veracruz">Boca del Río</a><a class="z6b" href="../ciudades/#p-Veracruz">Pedidos en línea para restaurantes en Boca del Río</a><a class="z6b" href="../ciudades/#p-Veracruz">Menú digital QR en Boca del Río</a></div><div class="z69"><a class="z6a" href="../ciudades/#p-Veracruz">Xalapa</a><a class="z6b" href="../ciudades/#p-Veracruz">Pedidos en línea para restaurantes en Xalapa</a><a class="z6b" href="../ciudades/#p-Veracruz">Menú digital QR en Xalapa</a></div><div class="z69"><a class="z6a" href="../ciudades/#p-QuintanaRoo">Cancún</a><a class="z6b" href="../ciudades/#p-QuintanaRoo">Pedidos en línea para restaurantes en Cancún</a><a class="z6b" href="../ciudades/#p-QuintanaRoo">Menú digital QR en Cancún</a></div><div class="z69"><a class="z6a" href="../ciudades/#p-QuintanaRoo">Playa del Carmen</a><a class="z6b" href="../ciudades/#p-QuintanaRoo">Pedidos en línea para restaurantes en Playa del Carmen</a><a class="z6b" href="../ciudades/#p-QuintanaRoo">Menú digital QR en Playa del Carmen</a></div><div class="z69"><a class="z6a" href="../ciudades/#p-QuintanaRoo">Tulum</a><a class="z6b" href="../ciudades/#p-QuintanaRoo">Pedidos en línea para restaurantes en Tulum</a><a class="z6b" href="../ciudades/#p-QuintanaRoo">Menú digital QR en Tulum</a></div><div class="z69"><a class="z6a" href="../ciudades/">Ciudad de México</a><a class="z6b" href="../ciudades/">Pedidos en línea para restaurantes en Ciudad de México</a><a class="z6b" href="../ciudades/">Menú digital QR en Ciudad de México</a></div></div></div><div class="dpanel" data-i="2" hidden><div class="z68" role="tabpanel"><div class="z69"><a class="z6a" href="../ciudades/">Roma</a><a class="z6b" href="../ciudades/">Pedidos en línea para restaurantes en la Roma</a><a class="z6b" href="../ciudades/">Menú QR para restaurantes en la Roma</a></div><div class="z69"><a class="z6a" href="../ciudades/">Condesa</a><a class="z6b" href="../ciudades/">Pedidos en línea para restaurantes en la Condesa</a><a class="z6b" href="../ciudades/">Menú QR para restaurantes en la Condesa</a></div><div class="z69"><a class="z6a" href="../ciudades/">Polanco</a><a class="z6b" href="../ciudades/">Pedidos en línea para restaurantes en Polanco</a><a class="z6b" href="../ciudades/">Menú QR para restaurantes en Polanco</a></div><div class="z69"><a class="z6a" href="../ciudades/">Coyoacán</a><a class="z6b" href="../ciudades/">Pedidos en línea para restaurantes en Coyoacán</a><a class="z6b" href="../ciudades/">Menú QR para restaurantes en Coyoacán</a></div><div class="z69"><a class="z6a" href="../ciudades/">Del Valle</a><a class="z6b" href="../ciudades/">Pedidos en línea para restaurantes en la Del Valle</a><a class="z6b" href="../ciudades/">Menú QR para restaurantes en la Del Valle</a></div><div class="z69"><a class="z6a" href="../ciudades/">Narvarte</a><a class="z6b" href="../ciudades/">Pedidos en línea para restaurantes en la Narvarte</a><a class="z6b" href="../ciudades/">Menú QR para restaurantes en la Narvarte</a></div><div class="z69"><a class="z6a" href="../ciudades/">Santa Fe</a><a class="z6b" href="../ciudades/">Pedidos en línea para restaurantes en Santa Fe</a><a class="z6b" href="../ciudades/">Menú QR para restaurantes en Santa Fe</a></div><div class="z69"><a class="z6a" href="../ciudades/">San Ángel</a><a class="z6b" href="../ciudades/">Pedidos en línea para restaurantes en San Ángel</a><a class="z6b" href="../ciudades/">Menú QR para restaurantes en San Ángel</a></div><div class="z69"><a class="z6a" href="../ciudades/">Juárez</a><a class="z6b" href="../ciudades/">Pedidos en línea para restaurantes en la Juárez</a><a class="z6b" href="../ciudades/">Menú QR para restaurantes en la Juárez</a></div><div class="z69"><a class="z6a" href="../ciudades/">Escandón</a><a class="z6b" href="../ciudades/">Pedidos en línea para restaurantes en la Escandón</a><a class="z6b" href="../ciudades/">Menú QR para restaurantes en la Escandón</a></div><div class="z69"><a class="z6a" href="../ciudades/">Tlalpan</a><a class="z6b" href="../ciudades/">Pedidos en línea para restaurantes en Tlalpan</a><a class="z6b" href="../ciudades/">Menú QR para restaurantes en Tlalpan</a></div><div class="z69"><a class="z6a" href="../ciudades/">Benito Juárez</a><a class="z6b" href="../ciudades/">Pedidos en línea para restaurantes en Benito Juárez</a><a class="z6b" href="../ciudades/">Menú QR para restaurantes en Benito Juárez</a></div></div></div><div class="dpanel" data-i="3" hidden><div class="z68" role="tabpanel"><div class="z69"><a class="z6a" href="../soluciones/">Pedidos en línea</a><a class="z6b" href="../soluciones/">Para llevar y a domicilio desde tu web y redes, sin comisión</a></div><div class="z69"><a class="z6a" href="../soluciones/#p-MenuQR">Menú digital QR</a><a class="z6b" href="../soluciones/#p-MenuQR">Tus clientes escanean, piden y pagan desde la mesa</a></div><div class="z69"><a class="z6a" href="../soluciones/#p-PosCocina">POS y pantalla de cocina</a><a class="z6b" href="../soluciones/#p-PosCocina">Punto de venta, comandas, pantalla de cocina e inventario</a></div><div class="z69"><a class="z6a" href="../soluciones/#p-Reservaciones">Reservaciones</a><a class="z6b" href="../soluciones/#p-Reservaciones">Reservas 24/7 con recordatorios y lista de espera</a></div><div class="z69"><a class="z6a" href="../soluciones/#p-WebApp">Página web y app</a><a class="z6b" href="../soluciones/#p-WebApp">Sitio con dominio propio y app con tu marca</a></div><div class="z69"><a class="z6a" href="../soluciones/#p-Lealtad">Lealtad y marketing</a><a class="z6b" href="../soluciones/#p-Lealtad">Recompensas, cupones y notificaciones para que regresen</a></div><div class="z69"><a class="z6a" href="#">Migrar de GloriaFood</a><a class="z6b" href="#">Alternativa a GloriaFood en México</a></div><div class="z69"><a class="z6a" href="../#p-Precios">Precios</a><a class="z6b" href="../#p-Precios">Precio de sistema de pedidos para restaurantes</a></div></div></div></div></section><footer class="z62"><div class="z6c"><div class="z6d"><div class="z6e"><img class="z6f" src="https://app.jugodelimon.com.mx/objects/quick-uploads/2494/85698cb96d24c1d2.jpg" alt="RooMéxico · Restaurant Online Ordering México"><p class="z70">Restaurant Online Ordering México. Pedidos en línea, menú QR, POS, reservaciones y lealtad para restaurantes, sin comisiones por pedido.</p><a href="mailto:contacto@roomexico.com">contacto@roomexico.com</a><a href="https://wa.me/525587970210?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20RooM%C3%A9xico%20para%20mi%20restaurante">WhatsApp 55 8797 0210</a><span>Lunes a viernes, 10:00 a 18:00 h</span></div><div class="z71"><h3 class="z72">Soluciones</h3><a class="z9" href="../soluciones/">Pedidos en línea</a><a class="z9" href="../soluciones/#p-MenuQR">Menú digital QR</a><a class="z9" href="../soluciones/#p-PosCocina">POS y pantalla de cocina</a><a class="z9" href="../soluciones/#p-Reservaciones">Reservaciones</a><a class="z9" href="../soluciones/#p-WebApp">Página web y app</a><a class="z9" href="../soluciones/#p-Lealtad">Lealtad y marketing</a></div><div class="z71"><h3 class="z72">Cobertura</h3><a class="z9" href="../ciudades/">Sistema de pedidos para restaurantes en Ciudad de México</a><a class="z9" href="../ciudades/#p-NuevoLeon">Sistema de pedidos para restaurantes en Nuevo León</a><a class="z9" href="../ciudades/#p-Jalisco">Sistema de pedidos para restaurantes en Jalisco</a><a class="z9" href="../ciudades/#p-Queretaro">Sistema de pedidos para restaurantes en Querétaro</a><a class="z9" href="../ciudades/#p-Puebla">Sistema de pedidos para restaurantes en Puebla</a><a class="z9" href="../ciudades/#p-Veracruz">Sistema de pedidos para restaurantes en Veracruz</a><a class="z9" href="../ciudades/#p-QuintanaRoo">Sistema de pedidos para restaurantes en Quintana Roo</a></div><div class="z71"><h3 class="z72">RooMéxico</h3><a class="z9" href="../#p-Precios">Precios</a><a class="z9" href="#">Alternativa a GloriaFood</a><a class="z9" href="#p-FAQ">Preguntas frecuentes</a><a class="z9" href="#p-Contacto">Contacto</a><a class="z9" href="../prueba-gratis/">Prueba gratis</a></div></div><div class="z73"><span>© 2026 RooMéxico · Una solución de Social Media México Consultoría · Álvaro Obregón, CDMX</span><span>Atendemos restaurantes en todo México</span></div></div></footer></div>
+<script>
+document.addEventListener('click',function(e){
+ var t=e.target.closest('.dtab');
+ if(t){var s=t.closest('section');s.querySelectorAll('.dtab').forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.style.borderBottomColor=on?'#F68B1E':'transparent';x.style.background=on?'#F3EFE7':'transparent';});
+  s.querySelectorAll('.dpanel').forEach(function(p){p.hidden=p.dataset.i!==t.dataset.i;});}
+});
+document.addEventListener('submit',function(e){var f=e.target;var w=f.closest('.f-wrap');if(!w)return;
+ e.preventDefault();if(!f.checkValidity()){f.reportValidity();return;}
+ setTimeout(function(){w.hidden=true;var ok=w.parentNode.querySelector('.f-ok');if(ok)ok.hidden=false;},50);});
+</script>
+</body>
+</html>
