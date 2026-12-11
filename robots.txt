@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ROOMexico.github.io/roomexico/sitemap.xml
